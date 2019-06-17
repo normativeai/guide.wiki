@@ -1,4 +1,6 @@
 The tool is a web application, which means that the only software required is a browser, such as Firefox or Chrome. In order to be able to use it, user needs to register an account using e-mail adress and a password. 
+***
+
 
 Please try out the Demo account - email: nai@uni.lu; password: nai
 
