@@ -1,3 +1,3 @@
-[introduction](Introduction)
+[Introduction](introduction)
 
-[getting_started](Getting started)
+[Getting started](getting_started)
